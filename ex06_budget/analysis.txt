@@ -1,0 +1,57 @@
+1. SPENDING BY CATEGORY
+|   Category                |   3 months ago    |   2 months ago    |   Last month  |   Total       |
+|---------------------------|-------------------|-------------------|---------------|---------------|
+|   Books                   |   €0.00           |   €38.90          |   €0.00       |   €38.90      |
+|   Electricity             |   €95.40          |   €102.10         |   €88.60      |   €286.10     |
+|   Entertainment & leisure |   €46.00          |   €304.00         |   €0.00       |   €350.00     |
+|   Fitness club            |   €45.00          |   €45.00          |   €45.00      |   €135.00     |
+|   Fuel                    |   €68.40          |   €112.80         |   €68.40      |   €249.60     |
+|   Groceries               |   €536.45         |   €806.40         |   €544.10     |   €1,886.95   |
+|   Insurance               |   €134.00         |   €134.00         |   €134.00     |   €402.00     |
+|   Market                  |   €34.50          |   €41.20          |   €34.50      |   €110.20     |
+|   Moving supplies         |   €0.00           |   €0.00           |   €54.90      |   €54.90      |
+|   Pharmacy                |   €23.80          |   €0.00           |   €15.40      |   €39.20      |
+|   Rent                    |   €2,050.00       |   €2,050.00       |   €2,050.00   |   €6,150.00   |
+|   Residence parking       |   €60.00          |   €60.00          |   €60.00      |   €180.00     |
+|   Restaurants             |   €186.00         |   €0.00           |   €72.00      |   €258.00     |
+|   School expenses         |   €0.00           |   €0.00           |   €197.60     |   €197.60     |
+|   Subscriptions           |   €35.97          |   €35.97          |   €68.96      |   €140.90     |
+|   Telecom                 |   €85.00          |   €85.00          |   €85.00      |   €255.00     |
+|   Transport pass          |   €96.00          |   €96.00          |   €96.00      |   €288.00     |
+|   Total                   |   €3,496.52       |   €3,911.37       |   €3,614.46   |   €11,022.35  |
+
+2. ANOMALIES
+|   Date                |   Label                       |   Amount (€)  |   Problem                                                                                                             |
+|-----------------------|-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|
+|   12 / 3 months ago   |   DD STREAMGALAXY             |   12.99       |   Two identical debits appear on the same day. This suggests a duplicate subscription charge.                         |
+|   14 / 2 months ago   |   CARD HYPERION SUPERMARKET   |   132.40      |   Two identical supermarket charges appear on the same day. This may be a duplicate card transaction.                 |
+|   19 / 3 months ago   |   CARD MILLIWAYS RESTAURANT   |   186.00      |   Unusually high restaurant expenditure compared with the €72.00 restaurant transaction recorded last month.          |
+|   12 / 2 months ago   |   DD STREAMGALAXY             |   12.99       |   Another pair of identical same-day subscription debits appears, suggesting the duplicate billing may be recurring.  |
+
+3. SAVINGS
+|   Saving                          |   Calculation                         |   Gain over a year (€)    |
+|-----------------------------------|---------------------------------------|---------------------------|
+|   Reduce Magrathea rent           |   (€2,050.00 - €1,650.00) × 12 months |   €4,800.00               |
+|   Reduce grocery spending by 10%  |   (€1,886.95 ÷ 3 months) × 12 × 10%   |   €754.78                 |
+|   Cancel Galactic Prime           |   €29.99 × 12 months                  |   €359.88                 |
+|   Total potential annual savings  |   €4,800.00 + €754.78 + €359.88       |   €5,914.66               |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+|   Item                    |   Monthly amount (€)  |   Comment                                                                                                         |
+|---------------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------|
+|   Rent                    |   €1,650.00           |   Magrathea rent including charges                                                                                |
+|   Groceries               |   €628.98             |   Based on the three-month average                                                                                |
+|   Electricity             |   €95.37              |   Based on the three-month average                                                                                |
+|   Insurance               |   €134.00             |   Home, contents and spacecar insurance                                                                           |
+|   Telecom                 |   €85.00              |   Broadband and telecom plans                                                                                     |
+|   Fuel                    |   €83.20              |   Based on the three-month average                                                                                |
+|   Subscriptions           |   €22.98              |   Retain Babel Music and one StreamGalaxy subscription; cancel Galactic Prime and investigate duplicate charges   |
+|   Entertainment & leisure |   €116.67             |   Monthly entertainment allowance                                                                                 |
+|   Restaurants             |   €86.00              |   Monthly restaurant allowance                                                                                    |
+|   Residence parking       |   €0.00               |   Light City expense removed                                                                                      |
+|   Transport pass          |   €0.00               |   Light City expense removed                                                                                      |
+|   Fitness club            |   €0.00               |   Light City expense removed                                                                                      |
+|   Market                  |   €0.00               |   Light City expense removed                                                                                      |
+|   Pharmacy                |   €0.00               |   Light City expense removed                                                                                      |
+|   School canteen          |   €0.00               |   Light City expense removed                                                                                      |
+|   Total                   |   €2,902.20           |   Total monthly budget on Magrathea                                                                               |

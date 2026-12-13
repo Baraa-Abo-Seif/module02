@@ -1,0 +1,11 @@
+ITEM 1: The Everyday Comfort Sofa
+    - Description: A comfortable two-seat fabric sofa in good used condition. Has minor signs of wear but is still suitable for everyday use.
+    - Price: 85 JOD
+
+ITEM 2: The Kitchen Companion Set
+    - Description: A collection of basic kitchen essentials, including pots, pans, and cooking utensils. All items are usable, with some normal signs of use.
+    - Price: 25 JOD
+
+ITEM 3: The Study Corner Desk
+    - Description: A practical wooden desk with a spacious tabletop and a small storage drawer. Has a few scratches but remains sturdy and functional.
+    - Price: 40 JOD
