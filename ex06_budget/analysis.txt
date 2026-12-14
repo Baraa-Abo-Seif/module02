@@ -20,13 +20,16 @@
 |   Transport pass          |   €96.00          |   €96.00          |   €96.00      |   €288.00     |
 |   Total                   |   €3,496.52       |   €3,911.37       |   €3,614.46   |   €11,022.35  |
 
+
+
 2. ANOMALIES
-|   Date                |   Label                       |   Amount (€)  |   Problem                                                                                                             |
-|-----------------------|-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|
-|   12 / 3 months ago   |   DD STREAMGALAXY             |   12.99       |   Two identical debits appear on the same day. This suggests a duplicate subscription charge.                         |
-|   14 / 2 months ago   |   CARD HYPERION SUPERMARKET   |   132.40      |   Two identical supermarket charges appear on the same day. This may be a duplicate card transaction.                 |
-|   19 / 3 months ago   |   CARD MILLIWAYS RESTAURANT   |   186.00      |   Unusually high restaurant expenditure compared with the €72.00 restaurant transaction recorded last month.          |
-|   12 / 2 months ago   |   DD STREAMGALAXY             |   12.99       |   Another pair of identical same-day subscription debits appears, suggesting the duplicate billing may be recurring.  |
+|   Date                                      | Label                                                       |   Amount (€)  |   Problem                                                                                                                                                                       |
+|---------------------------------------------|-------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|   14 / 2 months ago                         | CARD HYPERION SUPERMARKET                                   |   132.40      |   Two identical €132.40 card debits appear on the same day. One may be a duplicate payment.                                                                                     |
+|   12 / 3 months ago and 12 / 2 months ago   | DD STREAMGALAXY                                             |   12.99       |   Two identical €12.99 debits appear on the same day in both periods. This indicates recurring duplicate subscription billing.                                                  |
+|   12 / last month                           | DD STREAMGALAXY                                             |   15.99       |   The subscription price increased from €12.99 to €15.99, a €3.00 increase. A separate €12.99 debit also appears on the same day, requiring investigation.                      |
+|   7–8 / all three months                    | DD VOGON INSURANCE HOME + DD TOWEL INSURANCE HOME CONTENTS  |   80.00       |   Two separate home-related insurance policies are charged monthly (€42.00 and €38.00). Their coverage may overlap, so the policies should be checked for duplicate protection. |
+|   14 / last month                           | DD GALACTIC PRIME MONTHLY SUBSCRIPTION                      |   29.99       |   A new €29.99 monthly subscription appears for the first time last month, without any earlier matching charges. It should be verified as an authorised expense.                |
 
 3. SAVINGS
 |   Saving                          |   Calculation                         |   Gain over a year (€)    |
